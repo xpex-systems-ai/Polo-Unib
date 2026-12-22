@@ -17,8 +17,8 @@ export function LocationSection() {
 
           {/* Info */}
           <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-medium mb-6">
@@ -80,11 +80,11 @@ export function LocationSection() {
 
           {/* Facade photo */}
           <motion.div
-            initial={{ opacity: 0, x: 20 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 16 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
-            className="rounded-3xl overflow-hidden border border-border bg-navy shadow-[0_24px_60px_rgba(0,31,51,0.18)] aspect-[4/3] min-h-[280px] sm:min-h-[420px] relative"
+            className="w-full min-w-0 max-w-full rounded-3xl overflow-hidden border border-border bg-navy shadow-[0_24px_60px_rgba(0,31,51,0.18)] aspect-[4/3] min-h-[280px] sm:min-h-[420px] relative"
           >
             {!imgError ? (
               <img
