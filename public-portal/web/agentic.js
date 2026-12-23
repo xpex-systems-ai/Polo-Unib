@@ -61,7 +61,7 @@
       return {text:'Os valores e condições de '+courseLabel+' variam conforme a oferta. A professora Kelle pode confirmar os valores atuais, sem compromisso.',links:[link('Consultar valores com a equipe',contact('condições de '+courseLabel))]};
     }
     if(/matricul|inscri|inscrev|ingress|vestibul|document/.test(s)){
-      return {text:'Para iniciar '+courseLabel+', consulte os requisitos oficiais e confirme a documentação, modalidade e disponibilidade com o polo. Não envie documentos neste guia.',links:[link('Inscrições oficiais',base+'/matricular'),link('Falar com a equipe',contact(courseLabel))]};
+      return {text:'Para iniciar '+courseLabel+', consulte os requisitos oficiais e confirme a documentação, modalidade e disponibilidade com o polo. Não envie documentos neste guia.',links:[link('Falar com a equipe',contact(courseLabel))]};
     }
     if(/\bia\b|inteligencia artificial|video|tecnologia.*profiss/.test(s)){
       return {text:'Veja a trilha de IA aplicada '+(current?'a esta formação':'às profissões')+'. Ela reúne aplicações práticas, vídeos selecionados e um desafio fictício. É conteúdo educativo, não certificação.',links:[link('Ir para IA e carreira','#carreira')],career:true};
@@ -70,7 +70,7 @@
       return {text:'A equipe do polo atende pelo (61) 98236-7003. Você pode abrir o WhatsApp e decidir se deseja enviar a mensagem.',links:[link('WhatsApp da equipe',contact(courseLabel))]};
     }
     if(current&&/estudar|duracao|curso|formacao|disciplina|detalh|grade/.test(s)){
-      return {text:current[0]+': '+current[3]+' Duração informada no catálogo: '+current[4]+'. Consulte a matriz e as condições atualizadas na página oficial.',links:[link('Informação oficial do curso',base+current[5]),link('IA aplicada à carreira','#carreira')]};
+      return {text:current[0]+': '+current[3]+' Duração informada no catálogo: '+current[4]+'. Confirme a matriz, disponibilidade e condições com a professora Kelle.',links:[link('Consultar com a professora Kelle',contact(courseLabel)),link('IA aplicada à carreira','#carreira')]};
     }
     const fallback=answer(raw);
     if(fallback[0].startsWith('Ainda não tenho')){

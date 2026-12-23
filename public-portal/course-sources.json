@@ -1,0 +1,69 @@
+{
+  "updated": "2026-12-23",
+  "availability": "Catálogo nacional; confirmar oferta no polo local.",
+  "courses": [
+    {
+      "name": "Ciências Contábeis",
+      "source": "https://www.unibf.com.br/curso/graduacao-ead/ciencias-contabeis-bacharelado",
+      "photo": "https://www.pexels.com/photo/8297044/",
+      "license": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    {
+      "name": "Processos Gerenciais",
+      "source": "https://www.unibf.com.br/curso/graduacao-ead/processos-gerenciais-tecnologo-ead",
+      "photo": "https://www.pexels.com/photo/7688454/",
+      "license": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    {
+      "name": "Marketing Digital",
+      "source": "https://www.unibf.com.br/curso/graduacao-ead/marketing-digital-tecnologo-ead-1a-8m",
+      "photo": "https://www.pexels.com/photo/6016365/",
+      "license": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    {
+      "name": "Logística",
+      "source": "https://www.unibf.com.br/curso/graduacao-ead/logistica-tecnologo-ead",
+      "photo": "https://www.pexels.com/photo/6169659/",
+      "license": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    {
+      "name": "Gestão Financeira",
+      "source": "https://www.unibf.com.br/curso/graduacao-ead/gestao-financeira-tecnologo-ead",
+      "photo": "https://www.pexels.com/photo/8297126/",
+      "license": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    {
+      "name": "Gestão Pública",
+      "source": "https://www.unibf.com.br/curso/graduacao-ead/gestao-publica-tecnologo-ead",
+      "photo": "https://www.pexels.com/photo/7792863/",
+      "license": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    {
+      "name": "Ciência da Computação",
+      "source": "https://www.unibf.com.br/curso/graduacao-ead/ciencia-da-computacao-bacharelado",
+      "photo": "https://www.pexels.com/photo/1181673/",
+      "license": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    {
+      "name": "Gestão do Agronegócio",
+      "source": "https://www.unibf.com.br/curso/graduacao-semipresencial/gestao-do-agronegocio-tecnologo",
+      "photo": "https://www.pexels.com/photo/4975400/",
+      "license": "https://www.pexels.com/license/",
+      "illustrative": true
+    },
+    {
+      "name": "Educação Física",
+      "source": "https://www.unibf.com.br/curso/graduacao-semipresencial/educacao-fisica-bacharelado",
+      "photo": "https://www.pexels.com/photo/3796804/",
+      "license": "https://www.pexels.com/license/",
+      "illustrative": true
+    }
+  ]
+}

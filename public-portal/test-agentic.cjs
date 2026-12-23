@@ -18,7 +18,7 @@ const context={document:doc,window:{},Event:class{constructor(type){this.type=ty
 vm.runInNewContext(fs.readFileSync('web/agentic.js','utf8'),context);
 const openCourse=i=>e('results').events.click({target:{closest:s=>s==='[data-agent-course]'?{dataset:{agentCourse:String(i)}}:null}});
 const ask=q=>{e('agent-input').value=q;e('agent-form').events.submit({preventDefault(){}});return e('agent-log').children.at(-1)};
-for(let i=0;i<9;i++){
+for(let i=0;i<catalog.courses.length;i++){
  openCourse(i);assert.equal(e('agent-panel').hidden,false);assert(e('agent-context').textContent.includes(catalog.courses[i][0]));
  assert(ask('O que vou estudar?').children[0].textContent.startsWith(catalog.courses[i][0]));
  assert(ask('Quanto custa?').children[0].textContent.includes('valores e condições'));
@@ -31,9 +31,10 @@ assert(ask('12345678901').children[0].textContent.includes('Não envie informaç
 assert(ask('Qual a capital de Marte?').children[0].textContent.includes('Não tenho uma resposta confirmada'));
 const fallback=ask('Qual a capital de Marte?');assert(fallback.children[0].textContent.includes('em preparação'));assert(fallback.children[1].href.includes('wa.me/'));assert.equal(fallback.children.length,2);
 e('agent-close').click();assert.equal(e('agent-panel').hidden,true);
+assert.equal(catalog.courses.length,18); for(let i=9;i<18;i++){assert(fs.statSync('web/cover-'+i+'.webp').size>3000);assert(fs.readFileSync('web/agentic.css','utf8').includes('cover-'+i+'.webp'));} assert(source.includes('Tenho interesse • WhatsApp'));
 const html=fs.readFileSync('web/index.html','utf8');
 assert(html.includes('id="agent-panel"')&&html.includes('id="kelly-chatgpt-link"'));
 assert(!html.includes('Prévia privada para validação')&&html.includes('Portal de atendimento do Polo UniBF Cristalina-GO'));
 assert(html.includes('Kelle AI no ChatGPT — Em breve')&&html.includes('disabled aria-disabled="true"')&&!html.includes('chatgpt.com/plugins'));
 assert(source.includes('data-agent-course')&&source.includes('data-career-course')&&source.includes('cover-'));
-console.log('PASS: nove contextos, 27 respostas contextuais, localização, inscrição, atendimento, dados pessoais, fallback e fechamento.');
+console.log('PASS: 18 contextos, 54 respostas contextuais, localização, inscrição, atendimento, dados pessoais, fallback e fechamento.');

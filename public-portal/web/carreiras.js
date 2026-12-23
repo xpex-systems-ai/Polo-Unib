@@ -10,6 +10,7 @@
   };
   const catalog = [
     ['Administração • Bacharelado EAD','gestao'],['Análise e Desenvolvimento de Sistemas','tecnologia'],['Gestão de Recursos Humanos','rh'],['Pedagogia • Licenciatura semipresencial','educacao'],['Administração • Segunda graduação','gestao'],['Pedagogia • Segunda graduação','educacao'],['Psicopedagogia e Gestão Escolar','educacao'],['Psicopedagogia','educacao'],['Literatura, Leitura e Aprendizagem','educacao'],
+    ["Ciências Contábeis", "gestao"],["Processos Gerenciais", "gestao"],["Marketing Digital", "gestao"],["Logística", "gestao"],["Gestão Financeira", "gestao"],["Gestão Pública", "gestao"],["Ciência da Computação", "tecnologia"],["Gestão do Agronegócio", "agro"],["Educação Física", "saude"],
     ['Agro e agronomia • área de interesse','agro'],['Saúde e enfermagem • área de interesse','saude']
   ];
   const root = document.getElementById('carreira');
@@ -23,7 +24,7 @@
     const i=Number(select.value), t=tracks[catalog[i][1]]; active=t;
     $('#career-title').textContent=t.name;
     $('#career-track').textContent='TRILHA '+t.icon;
-    $('#career-note').textContent=i>=9?'Área de interesse: confirme cursos e disponibilidade com o polo.':'Curso do catálogo selecionado; confirme matrícula e condições com o polo.';
+    $('#career-note').textContent=i>=18?'Área de interesse: confirme cursos e disponibilidade com o polo.':'Curso do catálogo selecionado; confirme matrícula e condições com o polo.';
     $('#career-uses').replaceChildren(...t.uses.map(x=>safe('li',x)));
     $('#career-steps').replaceChildren(...t.steps.map((x,i)=>safe('li',String(i+1).padStart(2,'0')+' • '+x)));
     const schedule={'30':'Divida o estudo em blocos curtos de 30 minutos.','60':'Estude em sessões de uma hora, com uma prática por semana.','120':'Reserve duas horas por sessão, alternando estudo e prática.'}[time.value];
